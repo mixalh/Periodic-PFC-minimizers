@@ -1,0 +1,11 @@
+{
+  "title": "Periodic PFC minimizers: MATLAB code for \"Periodic energy minimizers and the phase diagram of the 3D phase field crystal model\"",
+  "upload_type": "software",
+  "description": "MATLAB code that generates every figure of J.B. van den Berg and J.F. Williams, Periodic energy minimizers and the phase diagram of the 3D phase field crystal model (2026). It finds periodic energy minimizers of the phase field crystal energy in all admissible space groups, continues them through the (m, alpha) plane, traces the phase boundaries, and proves the change in energy ordering at points along them with computer-assisted (Newton-Kantorovich) proofs in interval arithmetic (INTLAB).",
+  "creators": [
+    {"name": "van den Berg, J. B.", "affiliation": "Department of Mathematics, Vrije Universiteit Amsterdam"},
+    {"name": "Williams, J. F.", "affiliation": "Department of Mathematics, Simon Fraser University"}
+  ],
+  "license": "MIT",
+  "keywords": ["phase field crystal", "computer-assisted proof", "interval arithmetic", "space groups", "phase diagram", "MATLAB"]
+}

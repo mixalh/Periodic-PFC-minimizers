@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Periodic PFC minimizers: MATLAB code for \"Periodic energy minimizers and the phase diagram of the 3D phase field crystal model\""
+type: software
+authors:
+  - family-names: "van den Berg"
+    given-names: "J. B."
+    affiliation: "Department of Mathematics, Vrije Universiteit Amsterdam"
+  - family-names: "Williams"
+    given-names: "J. F."
+    affiliation: "Department of Mathematics, Simon Fraser University"
+version: "1.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/mixalh/Periodic-PFC-minimizers"
+keywords:
+  - phase field crystal
+  - computer-assisted proof
+  - interval arithmetic
