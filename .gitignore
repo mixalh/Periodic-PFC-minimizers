@@ -1,0 +1,14 @@
+# Computed results: every stage of ReproducePaper writes .mat/.fig files
+*.mat
+!data/*.mat
+*.fig
+*.log
+*.asv
+.DS_Store
+
+# Generated figures (ReproducePaper writes the paper's PNGs here)
+Figures/*
+!Figures/.gitkeep
+
+# Results of an earlier run, needed only by PlotKappaToZero
+BuildPhaseDiagram/PriorRun_Mar2026
