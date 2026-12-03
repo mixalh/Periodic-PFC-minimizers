@@ -114,6 +114,6 @@ for p = 1:nP
     axis off;
     title(Panels{p, 2}, 'FontSize', 16);
 end
-PaperFigureStyle(f);
+PaperFigureStyle(f, 9.9);   % fixed height: the window size varies by session
 exportgraphics(f, outFile, 'Resolution', 300);
 fprintf('Exported %s\n', outFile);

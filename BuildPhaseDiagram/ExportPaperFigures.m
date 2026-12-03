@@ -5,6 +5,9 @@
 % legend instead of the code's SG labels (SG 0 = lamellae and SG -17 =
 % hexagonal cylinders are code labels, not space groups), sized for print
 % with axis labels at the caption size (PAPERFIGURESTYLE), 300 dpi PNG.
+% The height is fixed (HeightCm) so the output does not depend on the
+% window size MATLAB gives the figure, which differs between desktop and
+% batch sessions.
 %
 %   FilledPhaseDiagram.fig      -> PhaseDiagram.png        (fig:phasediagram)
 %   FilledPhaseDiagramLB.fig    -> PhaseDiagramLB.png      (fig:LBphasediagram)
@@ -18,6 +21,7 @@ clear;
 close all;
 
 outDir = fullfile('..', 'Figures');
+HeightCm = 9.64;   % 13.5 cm wide; height as in the paper
 jobs = {
     'FilledPhaseDiagram.fig',     'PhaseDiagram.png',           'malpha'
     'FilledPhaseDiagramLB.fig',   'PhaseDiagramLB.png',         'LB'
@@ -51,7 +55,7 @@ for j = 1:size(jobs, 1)
         end
         L.String = s;
     end
-    PaperFigureStyle(f);
+    PaperFigureStyle(f, HeightCm);
     out = fullfile(outDir, jobs{j, 2});
     exportgraphics(f, out, 'Resolution', 300);
     close(f);
