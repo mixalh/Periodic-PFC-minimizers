@@ -12,3 +12,6 @@ Figures/*
 
 # Results of an earlier run, needed only by PlotKappaToZero
 BuildPhaseDiagram/PriorRun_Mar2026
+
+# Working copies the plot scripts write next to their .fig files
+BuildPhaseDiagram/*.png
